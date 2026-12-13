@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="frame-kit — The shared transfer-frame core: a self-describing frame, a rateless collector and byte/checksum utilities." width="100%">
+  <img src="assets/readme/card.svg" alt="frame-kit: The shared transfer-frame core: a self-describing frame, a rateless collector and byte/checksum utilities." width="100%">
 </p>
 <!-- visual:end -->
 
